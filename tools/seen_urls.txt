@@ -511,6 +511,7 @@ https://metr.org/notes/2026-07-24-metrics-of-model-ability
 https://metr.org/notes/2026-08-14-llm-contribution-to-discoveries
 https://metr.org/notes/2026-09-27-implementing-a-basic-blocking-action-monitor
 https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells
+https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task
 https://openai.com/academy/applications-of-ai
 https://openai.com/academy/brainstorming
 https://openai.com/academy/chatgpt-sites
@@ -555,9 +556,11 @@ https://openai.com/business/customer-stories/holiday-extras-dots
 https://openai.com/business/customer-stories/holidays-extras-codex
 https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
+https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/revolut
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
+https://openai.com/business/customer-stories/smart-biz-it-dots
 https://openai.com/business/customer-stories/sumitomo-life
 https://openai.com/business/enabling-a-data-driven-workforce-webinar
 https://openai.com/business/fine-tuning-gpt-4o-webinar
@@ -1629,6 +1632,7 @@ https://openai.com/index/path-to-astra
 https://openai.com/index/paul-christiano-joins-openai-foundation-board
 https://openai.com/index/people-first-ai-fund
 https://openai.com/index/people-first-ai-fund-grantees
+https://openai.com/index/people-must-remain-in-control-of-the-future
 https://openai.com/index/perplexity-and-intelligence
 https://openai.com/index/perplexity-improving-accuracy-with-astra
 https://openai.com/index/personal-finance-chatgpt
@@ -2111,6 +2115,7 @@ https://www.aisi.gov.uk/blog/second-progress-report
 https://www.aisi.gov.uk/blog/should-ai-systems-behave-like-people
 https://www.aisi.gov.uk/blog/strengthening-ai-resilience
 https://www.aisi.gov.uk/blog/stress-testing-asynchronous-monitoring-of-ai-coding-agents
+https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai
 https://www.aisi.gov.uk/blog/the-inspect-sandboxing-toolkit-scalable-and-secure-ai-agent-evaluations
 https://www.aisi.gov.uk/blog/third-progress-report
 https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development
