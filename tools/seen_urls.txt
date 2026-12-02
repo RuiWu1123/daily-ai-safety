@@ -233,6 +233,7 @@ https://blog.redwoodresearch.org/p/paper-distillation-for-incrimination
 https://blog.redwoodresearch.org/p/planning-for-extreme-ai-risks
 https://blog.redwoodresearch.org/p/plans-a-b-c-and-d-for-misalignment
 https://blog.redwoodresearch.org/p/prefix-cache-untrusted-monitors-a
+https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will
 https://blog.redwoodresearch.org/p/preventing-model-exfiltration-with
 https://blog.redwoodresearch.org/p/prioritizing-threats-for-ai-control
 https://blog.redwoodresearch.org/p/proposal-for-tracking-the-effects
@@ -512,6 +513,7 @@ https://metr.org/notes/2026-08-14-llm-contribution-to-discoveries
 https://metr.org/notes/2026-09-27-implementing-a-basic-blocking-action-monitor
 https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells
 https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task
+https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation
 https://openai.com/academy/applications-of-ai
 https://openai.com/academy/brainstorming
 https://openai.com/academy/chatgpt-sites
@@ -1520,6 +1522,7 @@ https://openai.com/index/openai-api
 https://openai.com/index/openai-appoints-denise-dresser
 https://openai.com/index/openai-appoints-retired-us-army-general
 https://openai.com/index/openai-available-at-fedramp-moderate
+https://openai.com/index/openai-aws-reinvent-2026
 https://openai.com/index/openai-baselines-acktr-a2c
 https://openai.com/index/openai-baselines-dqn
 https://openai.com/index/openai-baselines-ppo
@@ -2058,6 +2061,7 @@ https://www.aisi.gov.uk/blog/first-progress-report
 https://www.aisi.gov.uk/blog/fourth-progress-report
 https://www.aisi.gov.uk/blog/from-bugs-to-bypasses-adapting-vulnerability-disclosure-for-ai-safeguards
 https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research
+https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date
 https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations
 https://www.aisi.gov.uk/blog/harnessing-frontier-ai-for-cyber-defence
 https://www.aisi.gov.uk/blog/hibayes-improving-llm-evaluation-with-hierarchical-bayesian-modelling
@@ -2082,6 +2086,7 @@ https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-ad
 https://www.aisi.gov.uk/blog/interviewing-researchers-on-automation
 https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments
 https://www.aisi.gov.uk/blog/investigating-models-for-misalignment
+https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026
 https://www.aisi.gov.uk/blog/llm-judges-on-trial-a-new-statistical-framework-to-assess-autograders
 https://www.aisi.gov.uk/blog/long-form-tasks
 https://www.aisi.gov.uk/blog/making-safeguard-evaluations-actionable
@@ -2148,6 +2153,7 @@ https://www.aisi.gov.uk/research/breaking-agent-backbones-evaluating-the-securit
 https://www.aisi.gov.uk/research/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety
 https://www.aisi.gov.uk/research/consistency-training-can-entrench-misalignment
 https://www.aisi.gov.uk/research/conversational-ai-increases-political-knowledge-as-effectively-as-self-directed-internet-search
+https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra
 https://www.aisi.gov.uk/research/deep-ignorance-filtering-pretraining-data-builds-tamper-resistant-safeguards-into-open-weight-llms
 https://www.aisi.gov.uk/research/did-you-lie-evaluating-lie-detectors-across-model-scale-and-belief-verified-model-organisms
 https://www.aisi.gov.uk/research/does-self-evaluation-enable-wireheading-in-language-models
