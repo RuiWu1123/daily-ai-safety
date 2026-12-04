@@ -559,9 +559,11 @@ https://openai.com/business/customer-stories/holiday-extras-dots
 https://openai.com/business/customer-stories/holidays-extras-codex
 https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
+https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/momentic
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/revolut
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
@@ -1199,6 +1201,7 @@ https://openai.com/index/how-the-world-is-putting-chatgpt-to-work
 https://openai.com/index/how-to-connect-ai-usage-to-business-value
 https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores
 https://openai.com/index/how-we-detect-frontier-model-misalignment
+https://openai.com/index/how-we-measure-alignment
 https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment
 https://openai.com/index/how-we-will-do-better-for-australia
 https://openai.com/index/hp-frontier-partnership
@@ -2255,6 +2258,7 @@ https://www.alignmentforum.org/posts/CCt9oy8axcdvaGcPE/a-red-line-and-oversight-
 https://www.alignmentforum.org/posts/CDkbYSFTwggGE8mWp/coherent-care
 https://www.alignmentforum.org/posts/CmkAxJi83jRv9eXgJ/advice-for-making-robust-to-training-model-organisms-1
 https://www.alignmentforum.org/posts/DZaZ3fqHnvfLCftPu/sympathy-for-both-sides-of-the-egregious-misalignment-debate
+https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection
 https://www.alignmentforum.org/posts/EAE9u4YnE75eoiWDg/power-steering-behavior-steering-via-layer-to-layer-jacobian
 https://www.alignmentforum.org/posts/EEvHYKLsq92LmQ78a/paper-stringological-sequence-prediction-i-1
 https://www.alignmentforum.org/posts/EexsebbYhbe2gXkPP/the-current-bottleneck-is-political-will-not-research
@@ -2310,6 +2314,7 @@ https://www.alignmentforum.org/posts/RyDkpWGLQsCnABE78/operationalizing-fdt
 https://www.alignmentforum.org/posts/SD9jayFvEctW82Duk/what-capable-agents-must-know-why-ai-consciousness-may-be-an-2
 https://www.alignmentforum.org/posts/SdGbWkCZgCN7EGBxM/pragmatic-fdt-and-predictors-as-game-theory-1
 https://www.alignmentforum.org/posts/SvxaKP5KdkksZPcG7/predicting-when-rl-training-breaks-chain-of-thought
+https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics
 https://www.alignmentforum.org/posts/TTei7oq9ndjJFgnsT/paper-stringological-sequence-prediction-ii
 https://www.alignmentforum.org/posts/TZgezuYjkfMQxyqJC/value-generalisation-2-the-missing-hole-in-ais-abilities
 https://www.alignmentforum.org/posts/Tk4SF8qFdMrzGJGGw/how-well-do-models-follow-their-constitutions
@@ -2743,6 +2748,7 @@ https://www.anthropic.com/news/wellbeing-research-grants
 https://www.anthropic.com/news/where-stand-department-war
 https://www.anthropic.com/news/widening-conversation-ai
 https://www.anthropic.com/news/zoom-partnership-and-investment
+https://www.anthropic.com/research/2026-midterms
 https://www.anthropic.com/research/81k-economics
 https://www.anthropic.com/research/AI-assistance-coding-skills
 https://www.anthropic.com/research/AI-fluency-index
@@ -3008,10 +3014,12 @@ https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation
 https://www.apolloresearch.ai/science/more-capable-models-are-better-at-in-context-scheming
 https://www.apolloresearch.ai/science/our-research-on-strategic-deception-presented-at-the-uks-ai-safety-summit
 https://www.apolloresearch.ai/science/research-note-our-scheming-precursor-evals-had-limited-predictive-power-for-our-in-context-scheming-evals
+https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition
 https://www.apolloresearch.ai/science/science-of-scheming
 https://www.apolloresearch.ai/science/stress-testing-deliberative-alignment-for-anti-scheming-training
 https://www.apolloresearch.ai/science/the-evals-gap
 https://www.apolloresearch.ai/science/the-local-interaction-basis-identifying-computationally-relevant-and-sparsely-interacting-features-in-neural-networks
+https://www.apolloresearch.ai/science/toward-a-science-of-rl-dynamics
 https://www.apolloresearch.ai/science/towards-safety-cases-for-ai-scheming
 https://www.apolloresearch.ai/science/understanding-strategic-deception-and-deceptive-alignment
 https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3
