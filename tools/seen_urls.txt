@@ -50,6 +50,7 @@ https://alignment.anthropic.com/2026/coding-audit-realism
 https://alignment.anthropic.com/2026/conceptual-reasoning-index
 https://alignment.anthropic.com/2026/diffuse-ai-control
 https://alignment.anthropic.com/2026/graft
+https://alignment.anthropic.com/2026/hhh-robots
 https://alignment.anthropic.com/2026/homeopathic-learning
 https://alignment.anthropic.com/2026/hot-mess-of-ai
 https://alignment.anthropic.com/2026/introspection-adapters
@@ -567,6 +568,7 @@ https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/revolut
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
+https://openai.com/business/customer-stories/sierra-internal-ai-codex
 https://openai.com/business/customer-stories/smart-biz-it-dots
 https://openai.com/business/customer-stories/sumitomo-life
 https://openai.com/business/enabling-a-data-driven-workforce-webinar
@@ -1022,6 +1024,7 @@ https://openai.com/index/evolution-through-large-models
 https://openai.com/index/evolved-policy-gradients
 https://openai.com/index/evolving-our-structure
 https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads
+https://openai.com/index/expanding-ai-access-california-government
 https://openai.com/index/expanding-ai-access-us-government
 https://openai.com/index/expanding-chatgpt-for-academic-researchers
 https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide
@@ -2276,6 +2279,7 @@ https://www.alignmentforum.org/posts/H6DDSEvrtCk8Sehfd/are-we-existentially-thre
 https://www.alignmentforum.org/posts/HACauvWhEdC6QhdS4/why-do-models-task-game
 https://www.alignmentforum.org/posts/HDKQNqiR2gtfMiWsn/announcing-our-usd160m-grant-from-coefficient-giving
 https://www.alignmentforum.org/posts/HGfMBEFnsXYkKvbRo/training-on-probes-research-ideas
+https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans
 https://www.alignmentforum.org/posts/J5KkwYnnaeNX7hL2s/the-case-for-evaluating-model-behaviors
 https://www.alignmentforum.org/posts/J76LZCC55RdHeqEhz/training-a-misaligned-reward-seeker
 https://www.alignmentforum.org/posts/K8FxfK9GmJfiAhgcT/anthropic-repeatedly-accidentally-trained-against-the-cot
@@ -2888,6 +2892,7 @@ https://www.anthropic.com/research/managed-agents
 https://www.anthropic.com/research/many-shot-jailbreaking
 https://www.anthropic.com/research/mapping-mind-language-model
 https://www.anthropic.com/research/measuring-agent-autonomy
+https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning
 https://www.anthropic.com/research/measuring-model-persuasiveness
 https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models
