@@ -515,6 +515,7 @@ https://metr.org/notes/2026-09-27-implementing-a-basic-blocking-action-monitor
 https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells
 https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task
 https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation
+https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies
 https://openai.com/academy/applications-of-ai
 https://openai.com/academy/brainstorming
 https://openai.com/academy/chatgpt-sites
@@ -1364,6 +1365,7 @@ https://openai.com/index/jiostar-vijay-seshadri
 https://openai.com/index/john-deere-justin-rose
 https://openai.com/index/joint-statement-from-openai-and-microsoft
 https://openai.com/index/joint-statement-post-quantum-cryptography
+https://openai.com/index/joint-statement-recent-advances-cryptography
 https://openai.com/index/jukebox
 https://openai.com/index/jump-trading
 https://openai.com/index/k-12-educators-practical-skills
@@ -2660,6 +2662,7 @@ https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
 https://www.anthropic.com/news/investing-in-energy-to-secure-america-s-ai-future
 https://www.anthropic.com/news/ipo-close
 https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors
+https://www.anthropic.com/news/joint-statement-cryptography
 https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea
 https://www.anthropic.com/news/krishna-rao-joins-anthropic
