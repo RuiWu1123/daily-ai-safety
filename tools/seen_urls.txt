@@ -464,12 +464,14 @@ https://metr.org/blog/2026-05-08-rd-section-anthropic-risk-report-feb-2026-revie
 https://metr.org/blog/2026-05-08-task-substitution-and-uplift
 https://metr.org/blog/2026-05-11-ai-usage-survey
 https://metr.org/blog/2026-05-19-frontier-risk-report
+https://metr.org/blog/2026-06-09-claude-mythos-5
 https://metr.org/blog/2026-06-26-gpt-5-6-sol
 https://metr.org/blog/2026-07-21-expenditure-horizon
 https://metr.org/blog/2026-07-28-investigating-ai-propensities-after-incidents
 https://metr.org/blog/2026-08-14-funding-update
 https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation
 https://metr.org/blog/2026-08-31-security-update
+https://metr.org/blog/2026-09-01-claude-mythos-5-1
 https://metr.org/blog/2026-09-22-claude-opus-5-5
 https://metr.org/blog/2026-09-30-chris-painter-senate-testimony
 https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior
@@ -482,6 +484,7 @@ https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review
 https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring
 https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment
 https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review
+https://metr.org/blog/2026-11-09-claude-mythos-5-2
 https://metr.org/blog/2026-11-20-q4-2026-capability-update
 https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss
 https://metr.org/evaluations/claude-3-5-sonnet-report
@@ -2146,6 +2149,7 @@ https://www.aisi.gov.uk/blog/transect-making-large-scale-agentic-evaluations-eas
 https://www.aisi.gov.uk/blog/uk-germany-joint-statement-on-advanced-ai-safety-and-security
 https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025
 https://www.aisi.gov.uk/blog/what-can-sandboxed-ai-agents-learn-about-their-evaluation-environments
+https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people
 https://www.aisi.gov.uk/blog/why-i-joined-aisi---geoffrey-irving
 https://www.aisi.gov.uk/blog/why-were-working-on-white-box-control
 https://www.aisi.gov.uk/blog/will-it-become-harder-to-oversee-ai-systems
@@ -2180,6 +2184,7 @@ https://www.aisi.gov.uk/research/evaluating-whether-ai-models-would-sabotage-ai-
 https://www.aisi.gov.uk/research/evaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks
 https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability
 https://www.aisi.gov.uk/research/existing-large-language-model-unlearning-evaluations-are-inconclusive
+https://www.aisi.gov.uk/research/fundamental-limitations-in-defending-llm-finetuning-apis
 https://www.aisi.gov.uk/research/fundamental-limitations-in-defending-llm-finetuning-apis-2
 https://www.aisi.gov.uk/research/hibayes-a-hierarchical-bayesian-modeling-framework-for-ai-evaluation-statistics
 https://www.aisi.gov.uk/research/how-are-ai-agents-used-evidence-from-177-000-mcp-tools
@@ -2204,6 +2209,7 @@ https://www.aisi.gov.uk/research/quantifying-frontier-llm-capabilities-for-conta
 https://www.aisi.gov.uk/research/realitytest-how-people-probe-ai-identity-and-whether-models-disclose-it
 https://www.aisi.gov.uk/research/replibench-evaluating-the-autonomous-replication-capabilities-of-language-model-agents
 https://www.aisi.gov.uk/research/reprobait-can-coding-agents-build-their-own-biological-ai-tools
+https://www.aisi.gov.uk/research/safety-case-template-for-frontier-ai-a-cyber-inability-argument
 https://www.aisi.gov.uk/research/safety-case-template-for-frontier-ai-a-cyber-inability-argument-2
 https://www.aisi.gov.uk/research/safety-cases-a-scalable-approach-to-frontier-ai-safety
 https://www.aisi.gov.uk/research/security-challenges-in-ai-agent-deployment-insights-from-a-large-scale-public-competition
@@ -2938,6 +2944,7 @@ https://www.anthropic.com/research/shade-arena-sabotage-monitoring
 https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
 https://www.anthropic.com/research/small-samples-poison
 https://www.anthropic.com/research/smart-contracts
+https://www.anthropic.com/research/social-science-rct
 https://www.anthropic.com/research/softmax-linear-units
 https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai
 https://www.anthropic.com/research/statistical-approach-to-model-evals
@@ -3071,6 +3078,7 @@ https://www.goodfire.com/research/interpretability-for-alzheimers-detection
 https://www.goodfire.com/research/interpreting-evo-2
 https://www.goodfire.com/research/interpreting-inkling-2-mini
 https://www.goodfire.com/research/interpreting-lm-parameters
+https://www.goodfire.com/research/kimi-k3-1-monitors
 https://www.goodfire.com/research/logits-as-a-new-monitor-for-evaluation-awareness
 https://www.goodfire.com/research/manifold-steering
 https://www.goodfire.com/research/mapping-latent-spaces-llama
