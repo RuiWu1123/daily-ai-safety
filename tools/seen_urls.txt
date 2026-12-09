@@ -568,6 +568,7 @@ https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/momentic
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/revolut
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
@@ -1439,6 +1440,7 @@ https://openai.com/index/merge-builds-with-openai
 https://openai.com/index/meta-learning-for-wrestling
 https://openai.com/index/microscope
 https://openai.com/index/microsoft-invests-in-and-partners-with-openai
+https://openai.com/index/millennium-expands-openai-access
 https://openai.com/index/mirakl
 https://openai.com/index/mixi
 https://openai.com/index/mixpanel-incident
@@ -1942,6 +1944,7 @@ https://openai.com/index/virgin-atlantic
 https://openai.com/index/virgin-atlantic-oliver-byers
 https://openai.com/index/virgin-atlantic/chatgpt-work
 https://openai.com/index/vpt
+https://openai.com/index/vulnerability-response-with-ai
 https://openai.com/index/warp
 https://openai.com/index/wasmer
 https://openai.com/index/wayfair
@@ -1996,6 +1999,7 @@ https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactor
 https://openai.com/safety-alignment/misalignment-reports/unauthorized-communication-via-temporary-file-hosting-services
 https://openai.com/safety-alignment/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them
 https://openai.com/safety-alignment/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization
+https://openai.com/safety-alignment/update-aware-reasoning
 https://openai.com/signals/research/2026q1-update
 https://transluce.org/2025-fundraiser
 https://transluce.org/agent-activity
@@ -2105,6 +2109,7 @@ https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-ad
 https://www.aisi.gov.uk/blog/interviewing-researchers-on-automation
 https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments
 https://www.aisi.gov.uk/blog/investigating-models-for-misalignment
+https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
 https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026
 https://www.aisi.gov.uk/blog/llm-judges-on-trial-a-new-statistical-framework-to-assess-autograders
 https://www.aisi.gov.uk/blog/long-form-tasks
@@ -2911,6 +2916,7 @@ https://www.anthropic.com/research/multiagent-systems
 https://www.anthropic.com/research/mythos-preview
 https://www.anthropic.com/research/n-days
 https://www.anthropic.com/research/natural-language-autoencoders
+https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
 https://www.anthropic.com/research/next-generation-constitutional-classifiers
 https://www.anthropic.com/research/nuclear-safeguards-for-ai
 https://www.anthropic.com/research/off-switch-dual-use
@@ -3028,6 +3034,7 @@ https://www.apolloresearch.ai/science/measuring-reward-seeking-via-contrastive-b
 https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight
 https://www.apolloresearch.ai/science/more-capable-models-are-better-at-in-context-scheming
 https://www.apolloresearch.ai/science/our-research-on-strategic-deception-presented-at-the-uks-ai-safety-summit
+https://www.apolloresearch.ai/science/rare-events-may-dominate-misalignment-risk
 https://www.apolloresearch.ai/science/research-note-our-scheming-precursor-evals-had-limited-predictive-power-for-our-in-context-scheming-evals
 https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition
 https://www.apolloresearch.ai/science/science-of-scheming
