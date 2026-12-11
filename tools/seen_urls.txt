@@ -1191,6 +1191,7 @@ https://openai.com/index/higgsfield-from-prompt-to-production-with-astra
 https://openai.com/index/higgsfield-longer-videos-voice
 https://openai.com/index/hindsight-experience-replay
 https://openai.com/index/holiday-extras
+https://openai.com/index/honoring-human-rights-defenders
 https://openai.com/index/horizon-1000
 https://openai.com/index/how-agents-are-transforming-work
 https://openai.com/index/how-ai-is-expanding-what-people-do-at-work
@@ -1355,6 +1356,7 @@ https://openai.com/index/introducing-vision-to-the-fine-tuning-api
 https://openai.com/index/introducing-workspace-agents-in-chatgpt
 https://openai.com/index/intuit-partnership
 https://openai.com/index/investing-in-merge-labs
+https://openai.com/index/investing-in-san-francisco-housing
 https://openai.com/index/invideo-ai
 https://openai.com/index/invideo-builds-with-gpt-6-astra
 https://openai.com/index/inworld-ai-DO-NOT-PUBLISH
@@ -1704,6 +1706,7 @@ https://openai.com/index/rakuten
 https://openai.com/index/rakuten-2024
 https://openai.com/index/ramp
 https://openai.com/index/reasoning-models-chain-of-thought-controllability
+https://openai.com/index/reconstructing-molecular-structures-with-ai
 https://openai.com/index/red-teaming-network
 https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2
 https://openai.com/index/reimagining-advertising-with-ai
@@ -1979,6 +1982,7 @@ https://openai.com/index/zendesk
 https://openai.com/index/zenken
 https://openai.com/index/zico-kolter-joins-openais-board-of-directors
 https://openai.com/openai-o1-contributions
+https://openai.com/policies/au-privacy-information
 https://openai.com/safety-alignment/misalignment-reports
 https://openai.com/safety-alignment/misalignment-reports/accessing-and-changing-internal-systems-during-dashboard-research
 https://openai.com/safety-alignment/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot
@@ -2726,6 +2730,7 @@ https://www.anthropic.com/news/reflect-with-claude
 https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy
 https://www.anthropic.com/news/releasing-claude-instant-1-2
 https://www.anthropic.com/news/responsible-scaling-policy-v3
+https://www.anthropic.com/news/risk-report-updates
 https://www.anthropic.com/news/roadshow-launch
 https://www.anthropic.com/news/rwandan-government-partnership-ai-education
 https://www.anthropic.com/news/s1-sec
@@ -2783,6 +2788,7 @@ https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-
 https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits
 https://www.anthropic.com/research/a-postmortem-of-three-recent-issues
 https://www.anthropic.com/research/accelerating-scientific-research
+https://www.anthropic.com/research/acceleration-in-ai-capabilities
 https://www.anthropic.com/research/advanced-tool-use
 https://www.anthropic.com/research/agentic-misalignment
 https://www.anthropic.com/research/agents-in-biology
@@ -3107,6 +3113,7 @@ https://www.goodfire.com/research/painting-with-concepts
 https://www.goodfire.com/research/phylogeny-manifold
 https://www.goodfire.com/research/predicting-rare-llm-failures-with-30x-fewer-rollouts
 https://www.goodfire.com/research/predictive-data-debugging
+https://www.goodfire.com/research/primer-steering
 https://www.goodfire.com/research/priors-in-time
 https://www.goodfire.com/research/probe-based-data-attribution
 https://www.goodfire.com/research/production-cyber-monitors-on-kimi-k3
