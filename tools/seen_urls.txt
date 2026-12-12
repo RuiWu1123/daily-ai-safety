@@ -424,6 +424,7 @@ https://metr.org/blog/2023-12-04-metr-announcement
 https://metr.org/blog/2023-12-16-bounty-diverse-hard-tasks-for-llm-agents
 https://metr.org/blog/2024-02-07-2023-year-in-review
 https://metr.org/blog/2024-02-29-METR-task-standard
+https://metr.org/blog/2024-02-29-metr-task-standard
 https://metr.org/blog/2024-03-13-autonomy-evaluation-resources
 https://metr.org/blog/2024-03-15-example-autonomy-evaluation-protocol
 https://metr.org/blog/2024-03-15-guidelines-for-capability-elicitation
@@ -520,6 +521,7 @@ https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells
 https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task
 https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation
 https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies
+https://metr.org/notes/2026-12-11-agents-vs-adversaries
 https://openai.com/academy/applications-of-ai
 https://openai.com/academy/brainstorming
 https://openai.com/academy/chatgpt-sites
@@ -568,6 +570,7 @@ https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/momentic
+https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
@@ -1294,6 +1297,7 @@ https://openai.com/index/introducing-gpt-5-for-developers
 https://openai.com/index/introducing-gpt-6-1-sol
 https://openai.com/index/introducing-gpt-6-1-terra
 https://openai.com/index/introducing-gpt-6-2-astra-sol
+https://openai.com/index/introducing-gpt-6-3-astra
 https://openai.com/index/introducing-gpt-6-cyber
 https://openai.com/index/introducing-gpt-6-sol-and-luna
 https://openai.com/index/introducing-gpt-live
@@ -2387,6 +2391,7 @@ https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-comp
 https://www.alignmentforum.org/posts/e7Pd4Q9TF7jFdmPgz/imprecise-beliefs-a-tiny-introduction
 https://www.alignmentforum.org/posts/eAQZaiC3PcBhS4HjM/linkpost-interpreting-language-model-parameters
 https://www.alignmentforum.org/posts/eCR373J3NZwFbacnd/neural-nets-are-exceptionally-vulnerable-to-goal-self-hack
+https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation
 https://www.alignmentforum.org/posts/eKe7fky8kSt9DCJxZ/openai-astra-covertly-underperforms-on-safety-research
 https://www.alignmentforum.org/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought
 https://www.alignmentforum.org/posts/eeFFpKCDWE9gjfzsk/exploration-hacking-can-llms-learn-to-resist-rl-training-2
