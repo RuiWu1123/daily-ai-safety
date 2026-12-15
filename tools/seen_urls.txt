@@ -560,6 +560,7 @@ https://openai.com/business/customer-stories/ada
 https://openai.com/business/customer-stories/amplitude
 https://openai.com/business/customer-stories/blue-j
 https://openai.com/business/customer-stories/clay-plugins-openai
+https://openai.com/business/customer-stories/coderabbit-design-production-codex
 https://openai.com/business/customer-stories/godaddy
 https://openai.com/business/customer-stories/gondola
 https://openai.com/business/customer-stories/hebbia
@@ -569,9 +570,11 @@ https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
+https://openai.com/business/customer-stories/mixi-codex
 https://openai.com/business/customer-stories/momentic
 https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/ollive-ai-decisions-api
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/revolut
@@ -1365,6 +1368,7 @@ https://openai.com/index/invideo-ai
 https://openai.com/index/invideo-builds-with-gpt-6-astra
 https://openai.com/index/inworld-ai-DO-NOT-PUBLISH
 https://openai.com/index/ironclad
+https://openai.com/index/is-insurance-the-answer
 https://openai.com/index/itau-generative-ai
 https://openai.com/index/jakub-pachocki-announced-as-chief-scientist
 https://openai.com/index/jalapeno-first-results
@@ -1442,6 +1446,7 @@ https://openai.com/index/mavenagi
 https://openai.com/index/mazda-openai-automotive-design-astra
 https://openai.com/index/measuring-goodharts-law
 https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
+https://openai.com/index/meet-skydive
 https://openai.com/index/memory-and-new-controls-for-chatgpt
 https://openai.com/index/mercado-libre
 https://openai.com/index/mercari
@@ -1504,6 +1509,7 @@ https://openai.com/index/nonprofit-commission-advisors
 https://openai.com/index/nonprofit-commission-guidance
 https://openai.com/index/nonprofit-commission-report
 https://openai.com/index/norad-holiday-collaboration
+https://openai.com/index/norad-tracks-santa-2026
 https://openai.com/index/notion
 https://openai.com/index/ntt-data
 https://openai.com/index/nubank
@@ -1688,6 +1694,7 @@ https://openai.com/index/preparing-for-future-ai-capabilities-in-biology
 https://openai.com/index/preparing-for-malicious-uses-of-ai
 https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai
 https://openai.com/index/preply
+https://openai.com/index/preserving-human-understanding
 https://openai.com/index/previewing-gpt-5-6-sol
 https://openai.com/index/previewing-ultrafast
 https://openai.com/index/priorities-principles-third-party-assessments
@@ -2869,6 +2876,8 @@ https://www.anthropic.com/research/disempowerment-patterns
 https://www.anthropic.com/research/distributed-representations-composition-superposition
 https://www.anthropic.com/research/donating-open-source-petri
 https://www.anthropic.com/research/early-progress-drug-development
+https://www.anthropic.com/research/economic-index-data-release-december-2026
+https://www.anthropic.com/research/economic-index-december-2026-report
 https://www.anthropic.com/research/economic-index-geography
 https://www.anthropic.com/research/economic-index-june-2026-report
 https://www.anthropic.com/research/economic-index-march-2026-report
