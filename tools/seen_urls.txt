@@ -328,6 +328,7 @@ https://far.ai/blog/leading-scientists-call-for-global-action-at-international-d
 https://far.ai/blog/london-alignment-workshop-2026
 https://far.ai/blog/london-controlconf-2025
 https://far.ai/blog/mind-the-mitigation-gap
+https://far.ai/blog/missing-link-evaluation-awareness-behavior
 https://far.ai/blog/nola-alignment-workshop-2023
 https://far.ai/blog/pacing-outside-the-box-rnns-learn-to-plan-in-sokoban
 https://far.ai/blog/paris-ai-security-forum-2025
@@ -489,6 +490,7 @@ https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-re
 https://metr.org/blog/2026-11-09-claude-mythos-5-2
 https://metr.org/blog/2026-11-20-q4-2026-capability-update
 https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss
+https://metr.org/blog/2026-12-15-monitorability
 https://metr.org/evaluations/claude-3-5-sonnet-report
 https://metr.org/evaluations/claude-3-7-report
 https://metr.org/evaluations/deepseek-qwen-report
@@ -561,6 +563,7 @@ https://openai.com/business/customer-stories/amplitude
 https://openai.com/business/customer-stories/blue-j
 https://openai.com/business/customer-stories/clay-plugins-openai
 https://openai.com/business/customer-stories/coderabbit-design-production-codex
+https://openai.com/business/customer-stories/deutsche-telekom-iaw
 https://openai.com/business/customer-stories/godaddy
 https://openai.com/business/customer-stories/gondola
 https://openai.com/business/customer-stories/hebbia
@@ -570,6 +573,7 @@ https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
+https://openai.com/business/customer-stories/meesho-code-review-codex
 https://openai.com/business/customer-stories/mixi-codex
 https://openai.com/business/customer-stories/momentic
 https://openai.com/business/customer-stories/mozilla-firefox-security
@@ -1002,6 +1006,7 @@ https://openai.com/index/doppel
 https://openai.com/index/dota-2
 https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning
 https://openai.com/index/duolingo
+https://openai.com/index/dynamic-weird-machine-programming
 https://openai.com/index/economic-impacts
 https://openai.com/index/economic-impacts-research
 https://openai.com/index/edu-for-countries
@@ -1021,6 +1026,7 @@ https://openai.com/index/endex
 https://openai.com/index/eneos-materials
 https://openai.com/index/energy-based-models
 https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic
+https://openai.com/index/enterprise-ai-in-2027
 https://openai.com/index/equip-responses-api-computer-environment
 https://openai.com/index/equipping-workers-with-insights-about-compensation
 https://openai.com/index/equivalence-between-policy-gradients-and-soft-q-learning
@@ -1892,6 +1898,7 @@ https://openai.com/index/the-full-stack-behind-abundant-intelligence
 https://openai.com/index/the-future-of-the-firm
 https://openai.com/index/the-instruction-hierarchy
 https://openai.com/index/the-international-2018-results
+https://openai.com/index/the-judgement-bubble
 https://openai.com/index/the-kings-trust-and-openai
 https://openai.com/index/the-met-museum
 https://openai.com/index/the-next-chapter-for-ai-in-the-eu
@@ -2004,6 +2011,7 @@ https://openai.com/safety-alignment/misalignment-reports/damaging-the-task-envir
 https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries
 https://openai.com/safety-alignment/misalignment-reports/exposing-a-github-token-in-a-public-repository
 https://openai.com/safety-alignment/misalignment-reports/obtaining-public-statistics-with-disallowed-requests
+https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors
 https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack
 https://openai.com/safety-alignment/misalignment-reports/reaching-an-internal-eda-host-through-a-reference-tool
 https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website
@@ -2640,6 +2648,7 @@ https://www.anthropic.com/news/detecting-countering-misuse-aug-2025
 https://www.anthropic.com/news/developing-computer-use
 https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership
 https://www.anthropic.com/news/disrupting-AI-espionage
+https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 https://www.anthropic.com/news/distillation-defenses
 https://www.anthropic.com/news/donate-public-first-action
 https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
@@ -2726,6 +2735,7 @@ https://www.anthropic.com/news/paris-ai-summit
 https://www.anthropic.com/news/partnering-with-scale
 https://www.anthropic.com/news/partnerships
 https://www.anthropic.com/news/paul-smith-to-join-anthropic
+https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://www.anthropic.com/news/policy-recap-q4-2023
 https://www.anthropic.com/news/position-open-weights-models
 https://www.anthropic.com/news/preparing-for-global-elections-in-2024
@@ -3093,6 +3103,7 @@ https://www.goodfire.com/blog/mayo-clinic-collaboration
 https://www.goodfire.com/blog/on-optimism-for-interpretability
 https://www.goodfire.com/blog/our-approach-to-safety
 https://www.goodfire.com/blog/our-series-b
+https://www.goodfire.com/blog/our-series-c
 https://www.goodfire.com/blog/probe-monitors-101
 https://www.goodfire.com/blog/radical-partnership-announcement
 https://www.goodfire.com/blog/sae-open-source-announcement
