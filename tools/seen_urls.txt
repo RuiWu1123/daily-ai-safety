@@ -561,6 +561,7 @@ https://openai.com/ads/customers/vistaprint
 https://openai.com/business/customer-stories/ada
 https://openai.com/business/customer-stories/amplitude
 https://openai.com/business/customer-stories/blue-j
+https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 https://openai.com/business/customer-stories/clay-plugins-openai
 https://openai.com/business/customer-stories/coderabbit-design-production-codex
 https://openai.com/business/customer-stories/deutsche-telekom-iaw
@@ -579,6 +580,7 @@ https://openai.com/business/customer-stories/momentic
 https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/ollive-ai-decisions-api
+https://openai.com/business/customer-stories/perfectted
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/revolut
@@ -2257,6 +2259,7 @@ https://www.aisi.gov.uk/research/understanding-ai-trajectories-mapping-the-limit
 https://www.aisi.gov.uk/research/when-do-llm-preferences-predict-downstream-behavior
 https://www.aisi.gov.uk/research/white-box-control-at-uk-aisi---update-on-sandbagging-investigations
 https://www.aisi.gov.uk/research/why-human-ai-relationships-need-socioaffective-alignment-2
+https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution
 https://www.alignmentforum.org/posts/2ANCyejqxfqK2obEj
 https://www.alignmentforum.org/posts/2ANCyejqxfqK2obEj/some-natural-emergent-misalignment-from-reward-hacking-in
 https://www.alignmentforum.org/posts/2WkeiYFT5p3ph8Pkf/quick-paper-review-there-will-be-a-scientific-theory-of-deep
@@ -2718,6 +2721,7 @@ https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-par
 https://www.anthropic.com/news/mike-krieger-joins-anthropic
 https://www.anthropic.com/news/milan-office-opening
 https://www.anthropic.com/news/model-context-protocol
+https://www.anthropic.com/news/model-hardware-standard-arm
 https://www.anthropic.com/news/model-hardware-standard-research-preview
 https://www.anthropic.com/news/model-safety-bug-bounty
 https://www.anthropic.com/news/models
@@ -3074,6 +3078,7 @@ https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation
 https://www.apolloresearch.ai/science/more-capable-models-are-better-at-in-context-scheming
 https://www.apolloresearch.ai/science/our-research-on-strategic-deception-presented-at-the-uks-ai-safety-summit
 https://www.apolloresearch.ai/science/rare-events-may-dominate-misalignment-risk
+https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction
 https://www.apolloresearch.ai/science/research-note-our-scheming-precursor-evals-had-limited-predictive-power-for-our-in-context-scheming-evals
 https://www.apolloresearch.ai/science/rl-dynamics-trait-selection-decomposition
 https://www.apolloresearch.ai/science/science-of-scheming
