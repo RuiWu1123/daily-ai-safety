@@ -525,6 +525,7 @@ https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task
 https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation
 https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies
 https://metr.org/notes/2026-12-11-agents-vs-adversaries
+https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking
 https://openai.com/academy/applications-of-ai
 https://openai.com/academy/brainstorming
 https://openai.com/academy/chatgpt-sites
@@ -2451,6 +2452,7 @@ https://www.alignmentforum.org/posts/jfwhvd43sbpkGTLyn/full-automation-of-ai-r-a
 https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2
 https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history
 https://www.alignmentforum.org/posts/k3eKqKzq4Y7xnqEfZ/openai-has-already-ended-an-internal-pause
+https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks
 https://www.alignmentforum.org/posts/k4FjAzJwvYjFbCTKn/why-we-are-excited-about-confession
 https://www.alignmentforum.org/posts/k6HKzwqCY4wKncRkM/brief-explorations-in-llm-value-rankings
 https://www.alignmentforum.org/posts/kYkbcEo6YyjQiztpi/a-lay-introduction-to-on-the-complexity-of-neural
@@ -2508,6 +2510,7 @@ https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-inc
 https://www.alignmentforum.org/posts/uy6B5rEPvcwi55cBK/research-note-a-simpler-ai-timelines-model-predicts-99-ai-r
 https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc
 https://www.alignmentforum.org/posts/vPaXtarnJ37kGfPdJ/independent-alignment-of-language-models
+https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models
 https://www.alignmentforum.org/posts/virawHQekJsozwotz/paper-stringological-sequence-prediction-iii
 https://www.alignmentforum.org/posts/vjAM7F8vMZS7oRrrh/how-do-we-more-safely-defer-to-ais
 https://www.alignmentforum.org/posts/vzHtHHBJoKATi5SeK/empowerment-corrigibility-etc-are-simple-abstractions-of-a
