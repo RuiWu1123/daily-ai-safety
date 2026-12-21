@@ -2036,6 +2036,7 @@ https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignmen
 https://openai.com/safety-alignment/misalignment-reports/trying-to-prompt-inject-the-grader-in-filenames
 https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication
 https://openai.com/safety-alignment/misalignment-reports/unauthorized-communication-via-temporary-file-hosting-services
+https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case
 https://openai.com/safety-alignment/misalignment-reports/uploading-files-to-the-internet-in-order-to-cite-them
 https://openai.com/safety-alignment/misalignment-reports/using-a-funded-test-cryptocurrency-wallet-without-authorization
 https://openai.com/safety-alignment/update-aware-reasoning
