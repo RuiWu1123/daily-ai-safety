@@ -224,6 +224,7 @@ https://blog.redwoodresearch.org/p/measuring-no-cot-math-time-horizon
 https://blog.redwoodresearch.org/p/measuring-whether-ais-can-statelessly
 https://blog.redwoodresearch.org/p/misalignment-and-strategic-underperformance
 https://blog.redwoodresearch.org/p/my-agi-timeline-updates-from-gpt
+https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment
 https://blog.redwoodresearch.org/p/my-picture-of-the-present-in-ai
 https://blog.redwoodresearch.org/p/notes-on-cooperating-with-unaligned
 https://blog.redwoodresearch.org/p/notes-on-countermeasures-for-exploration
@@ -492,6 +493,9 @@ https://metr.org/blog/2026-11-20-q4-2026-capability-update
 https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss
 https://metr.org/blog/2026-12-15-monitorability
 https://metr.org/blog/2026-12-17-hawk
+https://metr.org/blog/2026-12-22-amazon-ergo
+https://metr.org/blog/2026-12-22-anthropic-alignment-assessment
+https://metr.org/blog/2026-12-22-anthropic-control-assessment
 https://metr.org/evaluations/claude-3-5-sonnet-report
 https://metr.org/evaluations/claude-3-7-report
 https://metr.org/evaluations/deepseek-qwen-report
@@ -826,6 +830,7 @@ https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources
 https://openai.com/index/chatgpt-enterprise-aws-marketplace
 https://openai.com/index/chatgpt-enterprise-spend-controls
 https://openai.com/index/chatgpt-expanding-world-of-work
+https://openai.com/index/chatgpt-financial-services-updates
 https://openai.com/index/chatgpt-for-academic-researchers
 https://openai.com/index/chatgpt-for-excel
 https://openai.com/index/chatgpt-for-teachers
@@ -1632,6 +1637,7 @@ https://openai.com/index/openai-pwc-finance-collaboration
 https://openai.com/index/openai-pytorch
 https://openai.com/index/openai-research-assistant
 https://openai.com/index/openai-residency
+https://openai.com/index/openai-safety-cases-update
 https://openai.com/index/openai-safety-update
 https://openai.com/index/openai-scholars
 https://openai.com/index/openai-scholars-2018-final-projects
@@ -1655,6 +1661,7 @@ https://openai.com/index/openai-to-acquire-orchestra-bio
 https://openai.com/index/openai-to-acquire-pierre
 https://openai.com/index/openai-to-acquire-promptfoo
 https://openai.com/index/openai-welcomes-cfo-cpo
+https://openai.com/index/opening-an-openai-office-in-canada
 https://openai.com/index/operator-system-card
 https://openai.com/index/optimizing-chatgpt
 https://openai.com/index/oracle
@@ -2332,6 +2339,7 @@ https://www.alignmentforum.org/posts/EexsebbYhbe2gXkPP/the-current-bottleneck-is
 https://www.alignmentforum.org/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic
 https://www.alignmentforum.org/posts/F3sDngvTL9uyfz53k/testing-gemini-models-for-scheming-tendencies
 https://www.alignmentforum.org/posts/FBqe5dt8ZjaHN4Xj9/announcing-the-corrigibility-research-fund
+https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment
 https://www.alignmentforum.org/posts/G4YXXbKt5cNSQbjXM/how-hard-is-it-to-inoculate-against-misalignment
 https://www.alignmentforum.org/posts/G9HdpyREaCbFJjKu5/it-is-reasonable-to-research-how-to-use-model-internals-in
 https://www.alignmentforum.org/posts/GHKYwjYtwzhukpBSb/axrp-episode-47-david-rein-on-metr-time-horizons
@@ -2366,6 +2374,7 @@ https://www.alignmentforum.org/posts/MruTFazc4iu6zPtyb
 https://www.alignmentforum.org/posts/MruTFazc4iu6zPtyb/measuring-non-verbalised-eval-awareness-by-implanting-eval
 https://www.alignmentforum.org/posts/MuLvZxMcy5WaKJu3H/my-research-a-computational-cognitive-neuroscience
 https://www.alignmentforum.org/posts/MuQDLAJyKJPFkw6q9/automating-subtle-emergent-misalignment-research
+https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and
 https://www.alignmentforum.org/posts/N5AmYkRks5CqAxvBg/metr-independent-assessment-of-ai-r-and-d-acceleration-at
 https://www.alignmentforum.org/posts/NFkj9J2BBLSjNuH5G/how-i-m-thinking-about-different-types-of-automated
 https://www.alignmentforum.org/posts/NQLCdfeNsQHZaJ8iC/preface-to-the-computational-agent-theory-and-asi-alignment
@@ -2416,6 +2425,7 @@ https://www.alignmentforum.org/posts/aTybJ6CPQrxEY8rE2/data-filtering-works-a-lo
 https://www.alignmentforum.org/posts/aYtrLhoZtCKZnfBvA/recent-llms-can-do-2-hop-and-3-hop-latent-no-cot-reasoning
 https://www.alignmentforum.org/posts/am5w2t9LzJB4sRhKw/a-conceptual-framework-for-reasoning-about-exploration
 https://www.alignmentforum.org/posts/bhtYqD4FdK6AqhFDF/fitness-seekers-generalizing-the-reward-seeking-threat-model
+https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of
 https://www.alignmentforum.org/posts/c2tqL9xPbttisAHtt
 https://www.alignmentforum.org/posts/c2tqL9xPbttisAHtt/tracing-eval-awareness-emergence-through-training-of-olmo-3
 https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models
@@ -3046,6 +3056,7 @@ https://www.anthropic.com/research/values-wild
 https://www.anthropic.com/research/vibe-physics
 https://www.anthropic.com/research/wellbeing-ai-use
 https://www.anthropic.com/research/what-work-can-robots-do
+https://www.anthropic.com/research/will-claude-discover-dark-matter
 https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/research/writing-tools-for-agents
 https://www.anthropic.com/research/your-thoughts-on-ai
@@ -3055,6 +3066,7 @@ https://www.apolloresearch.ai/blog/apollo-18-month-update
 https://www.apolloresearch.ai/blog/apollo-is-adopting-inspect
 https://www.apolloresearch.ai/blog/apollo-research-is-becoming-a-pbc
 https://www.apolloresearch.ai/blog/apollo-update-may-2026
+https://www.apolloresearch.ai/blog/embedded-evaluations-developer-trust
 https://www.apolloresearch.ai/blog/embedded-evaluators-are-necessary-for-meaningful-external-testing
 https://www.apolloresearch.ai/blog/on-testifying-on-misaligned-ai-in-the-us-senate
 https://www.apolloresearch.ai/blog/our-norms-coi-security-science-communication
