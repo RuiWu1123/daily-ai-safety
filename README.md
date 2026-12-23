@@ -34,7 +34,7 @@
 - 只收录实证/技术研究（论文、研究博客、技术笔记、模型评估报告、事故调查、对具体失败模式或安全技术的技术性分析）。不收新闻、政策评论、组织动态、招聘与融资公告，也不收 AI 进展/时间线预测、战略 essay、research agenda、入门指南与书单、播客、纯工具发布（这些会出现在日报的"其它动态"里）。这条规则对所有 lab 一致适用，包括 Anthropic 与 OpenAI。
 - 收录范围：
   - Anthropic：[Alignment Science Blog](https://alignment.anthropic.com/) + [anthropic.com/research 的 Alignment team 页](https://www.anthropic.com/research/team/alignment)，全部历史
-  - OpenAI：[Alignment Research Blog](https://alignment.openai.com/)，含 Misalignment Reports and Notices，全部历史
+  - OpenAI：[Safety & Alignment](https://openai.com/safety-alignment/)（原 alignment.openai.com），含 Misalignment Reports and Notices，全部历史
   - METR、Apollo Research、UK AISI、FAR.AI、Goodfire（只看 research 页，不含生物/基因组/材料等科学应用）、Transluce、Redwood Research：全部历史
   - Alignment Forum：2025 年至今，上述 lab 研究员发布（含 lab 研究员合著的 MATS / Fellows 项目）的帖子
 - 简读格式：背景/动机 → 做了什么 → 主要发现 → 作者的解读、局限与结论。少数涉及攻击手法或生物/化学内容的条目只写到摘要层面。

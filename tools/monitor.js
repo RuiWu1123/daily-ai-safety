@@ -69,13 +69,17 @@ function rssLinks(src) {
 }
 
 function substackLinks(src) {
+  // Substack's archive API now returns {posts, nextCursor} and rejects the old offset parameter.
   const out = [];
-  for (let off = 0; off < 100; off += 25) {
-    const s = curl([`${src.url}/api/v1/archive?sort=new&offset=${off}&limit=25`]);
-    let arr; try { arr = JSON.parse(s); } catch (e) { break; }
+  let cursor = '';
+  for (let page = 0; page < 4; page++) {
+    const s = curl([`${src.url}/api/v1/archive?sort=new&limit=25${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ''}`]);
+    let d; try { d = JSON.parse(s); } catch (e) { break; }
+    const arr = Array.isArray(d) ? d : (d.posts || []);
     if (!arr.length) break;
     for (const p of arr) out.push({ url: norm(p.canonical_url || `${src.url}/p/${p.slug}`), text: p.title, date: p.post_date });
-    if (off === 0 && arr.length < 25) break;
+    cursor = Array.isArray(d) ? '' : d.nextCursor;
+    if (!cursor) break;
   }
   return out;
 }
