@@ -362,6 +362,8 @@ https://far.ai/research/accidental-misalignment-fine-tuning-language-models-indu
 https://far.ai/research/adversarial-circuit-evaluation
 https://far.ai/research/adversarial-policies-beat-superhuman-go-ais
 https://far.ai/research/ai-companies-should-report-pre--and-post-mitigation-safety-evaluations
+https://far.ai/research/ai-persuasion-as-a-threat-to-human-control
+https://far.ai/research/ai-security-leaderboard-methodology-results-and-minimal-standard
 https://far.ai/research/among-us-a-sandbox-for-measuring-and-detecting-agentic-deception
 https://far.ai/research/an-invariant-learning-characterization-of-controlled-text-generation
 https://far.ai/research/archetypal-sae-adaptive-and-stable-dictionary-learning-for-concept-extraction-in-large-vision-models
@@ -375,6 +377,7 @@ https://far.ai/research/concept-influence-leveraging-interpretability-to-improve
 https://far.ai/research/eliciting-latent-predictions-from-transformers-with-the-tuned-lens
 https://far.ai/research/emergent-persuasion-will-llms-persuade-without-being-prompted
 https://far.ai/research/evaluating-the-moral-beliefs-encoded-in-llms
+https://far.ai/research/evaluating-using-mock-tool-calls-to-quarantine-untrusted-prompt-inputs
 https://far.ai/research/exploiting-novel-gpt-4-apis
 https://far.ai/research/exploring-scaling-trends-in-llm-robustness
 https://far.ai/research/few-shot-adaptation-works-with-unpredictable-data
@@ -393,16 +396,20 @@ https://far.ai/research/open-problems-in-mechanistic-interpretability
 https://far.ai/research/open-technical-problems-in-open-weight-ai-model-risk-management
 https://far.ai/research/path-channels-and-plan-extension-kernels-a-mechanistic-description-of-planning-in-a-sokoban-rnn
 https://far.ai/research/planning-behavior-in-a-recurrent-neural-network-that-plays-sokoban
+https://far.ai/research/position-preparing-for-ai-systems-that-deceive-developers
 https://far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion
 https://far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models
 https://far.ai/research/pretraining-language-models-with-human-preferences
 https://far.ai/research/revisiting-attempts-to-persuade
 https://far.ai/research/rl-with-kl-penalties-is-better-viewed-as-bayesian-inference
 https://far.ai/research/scaling-laws-for-data-poisoning-in-llms
+https://far.ai/research/scaling-trends-for-lie-detector-oversight-in-preference-learning
 https://far.ai/research/securing-agentic-ai-discussion-paper
 https://far.ai/research/stack-adversarial-attacks-on-llm-safeguard-pipelines
 https://far.ai/research/starc-a-general-framework-for-quantifying-differences-between-reward-functions
 https://far.ai/research/tamperbench-systematically-stress-testing-llm-safety-under-fine-tuning-and-tampering
+https://far.ai/research/telling-fibs-probes-effectively-detect-sabotage-and-catch-unverbalized-deception
+https://far.ai/research/the-2026-singapore-consensus-on-global-ai-safety-research-priorities
 https://far.ai/research/the-obfuscation-atlas-mapping-where-honesty-emerges-in-rlvr-with-deception-probes
 https://far.ai/research/the-safety-gap-toolkit-evaluating-hidden-dangers-of-open-source-models
 https://far.ai/research/the-singapore-consensus-on-global-ai-safety-research-priorities
