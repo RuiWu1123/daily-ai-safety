@@ -183,6 +183,7 @@ https://blog.redwoodresearch.org/p/clarifying-ai-r-and-d-threat-models
 https://blog.redwoodresearch.org/p/comparing-risk-from-internally-deployed
 https://blog.redwoodresearch.org/p/continual-learning-might-make-your
 https://blog.redwoodresearch.org/p/cot-controllability-evals-seem-very
+https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the
 https://blog.redwoodresearch.org/p/ctrl-z-controlling-ai-agents-via
 https://blog.redwoodresearch.org/p/current-ais-seem-pretty-misaligned
 https://blog.redwoodresearch.org/p/distinguish-between-inference-scaling
